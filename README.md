@@ -1,5 +1,7 @@
 # masana6ce-rusEFI
 
+日本語 | [English](README.en.md)
+
 ## Mazda Roadster NA6CE × rusEFI
 
 1992年式ユーノス・ロードスター（NA6CE、雅号）に、オープンソースのエンジン制御システム **rusEFI** を導入するプロジェクトです。純正車両ハーネスを極力加工せず、48極変換アダプターを介して接続し、従来のFreedom ECUへ戻せる構成を維持します。
