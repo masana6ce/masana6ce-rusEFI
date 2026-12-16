@@ -80,7 +80,7 @@ The following reflects reported in-vehicle progress. A checked item does not imp
 
 TunerStudio was used for initial setup. The current approach is to primarily use the official rusEFI Tuner and contribute feedback to the community and improvements to the official tool.
 
-The custom **Quicktuner for rusEFI** supports VE, ignition timing and target AFR maps. Version 0.8.8 was tested in the vehicle for map changes and the Burn operation. Full MSQ restoration and persistence after power cycling require separate validation.
+The custom **[Quicktuner for rusEFI](Quicktuner/README_EN.md)** supports VE, ignition timing and target AFR maps. Version 0.8.8 was tested in the vehicle for map changes and the Burn operation. On December 16, 2026, the developer reported successful operation of v0.8.13 in the vehicle. See the [Quicktuner documentation](Quicktuner/README_EN.md) for installation, controls and compatibility. Full MSQ restoration and persistence after power cycling require separate validation.
 
 - The `main` branch stores the current baseline and technical documentation.
 - Manage MSQ files read from the ECU together with the corresponding firmware identification.
@@ -124,4 +124,4 @@ This is an independent research, fabrication and validation project. Successful 
 
 Garage Masa / Japan
 
-*Last updated: 2026-12-05*
+*Last updated: 2026-12-16*
