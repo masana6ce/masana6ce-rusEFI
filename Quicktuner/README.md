@@ -13,7 +13,10 @@ Garage Masa（ガレージ雅）の「[盆栽ECU](https://masastudio.jp/car/bons
 
 ## ソフトウェアと導入
 
-Pythonソース版です。BATやEXEは不要です。配布用ソースの掲載は準備中です。
+**[v0.8.13 一般配布ZIPをダウンロード](https://github.com/masana6ce/masana6ce-rusEFI/raw/refs/heads/main/Quicktuner/Quicktuner_for_rusEFI_v0.8.13.zip)**（約45 KB）。Pythonソース版です。BATやEXEは不要です。実行に必要な6本のPythonモジュール、requirements.txt、日英READMEを収録。テストコード・車両固有の設定は含みません。ソースコードはこのフォルダーでも閲覧できます。
+
+SHA-256: `d1ddd346c8118151e79a74b5683507e5aa8bacc1dcf073f0b4ac8d65b6f3f83a`
+
 Pythonを[公式サイト](https://www.python.org/downloads/windows/)から導入し、Tcl/Tkを含めてインストールしてください。ソースをローカルの書き込み可能なフォルダーに展開し、コマンドプロンプトまたはPowerShellでそのフォルダーに移動します。
 
 ```shell

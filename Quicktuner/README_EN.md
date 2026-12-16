@@ -13,7 +13,9 @@ An independent Python tuning utility from Garage Masa's [Bonsai ECU](https://mas
 
 ## Installation and launch
 
-Python source distribution; no batch files or EXE needed. Source files are pending upload.
+**[Download v0.8.13 ZIP](https://github.com/masana6ce/masana6ce-rusEFI/raw/refs/heads/main/Quicktuner/Quicktuner_for_rusEFI_v0.8.13.zip)** (approximately 45 KB). Python source distribution; no batch files or EXE needed. Includes the six runtime Python modules, requirements.txt and Japanese/English README files. Development tests and vehicle-specific configuration are excluded. Source files are also available in this directory.
+
+SHA-256: `d1ddd346c8118151e79a74b5683507e5aa8bacc1dcf073f0b4ac8d65b6f3f83a`
 
 Install [Python for Windows](https://www.python.org/downloads/windows/) with Tcl/Tk. Extract the source files into a writable local directory. Open Command Prompt or PowerShell in that directory:
 
